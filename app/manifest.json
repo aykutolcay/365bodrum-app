@@ -1,0 +1,56 @@
+
+{
+  "name": "365bodrum - Bodrum Dijital Rehberi",
+  "short_name": "365bodrum",
+  "description": "Bodrum'un en kapsamlı dijital rehberi. QR kod tarayarak özel indirimler kazanın!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "tr",
+  "categories": ["travel", "lifestyle", "food", "entertainment"],
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "QR Tara",
+      "short_name": "QR Tara",
+      "description": "QR kod tarayarak indirim kazan",
+      "url": "/scan-qr",
+      "icons": [{ "src": "/qr-icon.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Restoranlar",
+      "short_name": "Restoranlar",
+      "description": "Bodrum restoranları",
+      "url": "/restaurants",
+      "icons": [{ "src": "/restaurant-icon.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Harita",
+      "short_name": "Harita",
+      "description": "Yakındaki yerler",
+      "url": "/map",
+      "icons": [{ "src": "/map-icon.png", "sizes": "96x96" }]
+    }
+  ]
+}
